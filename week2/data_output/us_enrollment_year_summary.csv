@@ -1,0 +1,4 @@
+reporting_year,rows_loaded,campuses_reported,observed_headcount_reported_only,campuses_missing,coverage_pct
+2023,401,363,869235,38,90.5
+2024,401,361,863319,40,90.0
+2025,401,373,905675,28,93.0

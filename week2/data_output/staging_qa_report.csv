@@ -1,0 +1,12 @@
+check,status,detail
+Institutions: unique source_id,PASS,300 rows
+Campuses: unique source_id,PASS,401 rows
+Enrollment: unique source_id (campus + year),PASS,1203 rows
+Campuses with no matching institution,PASS,0 orphans
+Enrollment rows with no matching campus,PASS,0 orphans
+Campuses with no enrollment rows,PASS,0 campuses
+Campuses with all 3 reporting years,PASS,0 campuses incomplete
+Enrollment rows missing reporting_year,PASS,0 rows
+Reported rows with no headcount,PASS,0 rows
+Not-reported rows that still have headcount,PASS,0 rows
+2024 reported campuses match Week 1 (361),PASS,361 reported
