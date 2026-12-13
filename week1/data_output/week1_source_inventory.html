@@ -1,0 +1,66 @@
+<h1>Week 1 Source Inventory — U.S. Institution Data</h1>
+<p><strong>Intern:</strong> Muskaan Fatima
+<strong>Date completed:</strong> 2026-12-03
+<strong>Supervisor review due:</strong> End of Week 1</p>
+<hr />
+<h2>1. Primary Data Source</h2>
+<ul>
+<li><strong>Source:</strong> Swatcloud synthetic starter dataset (fictional)</li>
+<li><strong>Files used:</strong> institutions.csv, campuses.csv, campus_enrollment.csv, programs.csv</li>
+<li><strong>Coverage:</strong> 300 US institutions, 401 US campuses, AY 2024 enrollment</li>
+<li><strong>Note:</strong> All institution names and enrollment figures are synthetic.
+  Do NOT use for real market estimates or institution outreach.</li>
+</ul>
+<h2>2. U.S. Institution Count</h2>
+<ul>
+<li>Total US institutions (DISTINCT): 300</li>
+<li>By type: public_college (103), private_career_college (99), university (98)</li>
+<li>States covered: IL, WA, CA, NY, TX, MA (top 6)</li>
+</ul>
+<h2>3. Campus Geography</h2>
+<ul>
+<li>Total US campuses: 401</li>
+<li>Distinct institution_ids: 300</li>
+<li>Inflation if campus rows used instead: 101 extra (must use nunique)</li>
+<li>Institutions with campuses in more than 1 city: 53</li>
+</ul>
+<h2>4. Enrollment Coverage (AY 2024)</h2>
+<ul>
+<li>Campuses with reported data: 361 (90.0%)</li>
+<li>Campuses with MISSING data: 40 (10.0%)</li>
+<li>Highest gap city: Chicago (7 missing, 83.3% coverage)</li>
+<li>Best covered city: Peoria (1 missing, 97.3% coverage)</li>
+</ul>
+<h2>5. QA Validation Result</h2>
+<ul>
+<li>Fixture file: expected_2024_city_rollups.csv</li>
+<li>Cities validated: 12</li>
+<li>Metrics checked: institution_count, campus_count,
+  campuses_reporting, observed_headcount</li>
+<li>Result: ALL COUNTS MATCH. Week 1 validation PASSED.</li>
+</ul>
+<h2>6. Critical Data Rules Confirmed</h2>
+<ul>
+<li>Always use DISTINCT institution_id (nunique), never campus row count</li>
+<li>Never substitute FTE or completions for missing headcount</li>
+<li>Multi-city institutions (53) appear in both city rollups but
+  institution total stays 300 (deduplicated)</li>
+<li>Label partial totals clearly in all outputs</li>
+</ul>
+<h2>7. Real-World Source (for production use)</h2>
+<ul>
+<li>NCES IPEDS: https://nces.ed.gov/ipeds/</li>
+<li>Latest release: January 6, 2026</li>
+<li>APA 7 reference:
+  National Center for Education Statistics. (2026). Integrated
+  Postsecondary Education Data System (IPEDS) [Data set].
+  U.S. Department of Education. https://nces.ed.gov/ipeds/</li>
+</ul>
+<h2>8. Files Produced This Week</h2>
+<ul>
+<li>us_institution_type_inventory.csv (36 rows)</li>
+<li>us_multicity_institutions.csv</li>
+<li>us_missing_2024_headcount.csv (40 rows)</li>
+<li>us_city_rollup_my_counts.csv</li>
+<li>week1_source_inventory.md (this file)</li>
+</ul>

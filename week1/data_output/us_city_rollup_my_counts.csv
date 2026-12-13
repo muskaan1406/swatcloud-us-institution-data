@@ -1,0 +1,25 @@
+country,region,city,institution_count,campus_count,campuses_reporting,observed_headcount
+CA,AB,Calgary,28,30,26,63713
+CA,AB,Edmonton,29,33,31,89034
+CA,BC,Vancouver,35,37,35,101221
+CA,BC,Victoria,38,43,42,100199
+CA,MB,Brandon,26,29,26,61669
+CA,MB,Winnipeg,22,26,25,77570
+CA,NS,Halifax,23,26,24,78663
+CA,NS,Sydney,40,46,40,93805
+CA,ON,Ottawa,31,38,35,81112
+CA,ON,Toronto,20,25,21,35187
+CA,QC,Montréal,29,33,31,56995
+CA,QC,Québec City,21,29,26,77791
+US,CA,Los Angeles,33,36,32,84460
+US,CA,San Jose,31,41,35,69758
+US,IL,Chicago,39,42,35,89360
+US,IL,Peoria,36,37,36,95993
+US,MA,Boston,22,27,25,61120
+US,MA,Worcester,21,24,23,43270
+US,NY,Buffalo,23,25,24,54096
+US,NY,New York,34,39,35,94443
+US,TX,Austin,24,28,27,52545
+US,TX,Dallas,28,33,29,58205
+US,WA,Seattle,26,29,26,52581
+US,WA,Spokane,36,40,34,107488

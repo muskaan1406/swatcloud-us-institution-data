@@ -1,0 +1,37 @@
+institution_type,primary_region,primary_city,institution_count
+private_career_college,CA,Los Angeles,6
+private_career_college,CA,San Jose,10
+private_career_college,IL,Chicago,8
+private_career_college,IL,Peoria,9
+private_career_college,MA,Boston,7
+private_career_college,MA,Worcester,8
+private_career_college,NY,Buffalo,7
+private_career_college,NY,New York,7
+private_career_college,TX,Austin,7
+private_career_college,TX,Dallas,11
+private_career_college,WA,Seattle,8
+private_career_college,WA,Spokane,11
+public_college,CA,Los Angeles,11
+public_college,CA,San Jose,9
+public_college,IL,Chicago,10
+public_college,IL,Peoria,11
+public_college,MA,Boston,4
+public_college,MA,Worcester,8
+public_college,NY,Buffalo,5
+public_college,NY,New York,12
+public_college,TX,Austin,7
+public_college,TX,Dallas,10
+public_college,WA,Seattle,3
+public_college,WA,Spokane,13
+university,CA,Los Angeles,8
+university,CA,San Jose,6
+university,IL,Chicago,13
+university,IL,Peoria,11
+university,MA,Boston,9
+university,MA,Worcester,2
+university,NY,Buffalo,6
+university,NY,New York,12
+university,TX,Austin,7
+university,TX,Dallas,6
+university,WA,Seattle,7
+university,WA,Spokane,11
