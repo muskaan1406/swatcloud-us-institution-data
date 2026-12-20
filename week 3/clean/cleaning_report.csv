@@ -1,0 +1,17 @@
+check,rows_affected,action
+institutions with missing institution_id,0,flagged
+institutions with missing institution_name,0,flagged
+institutions with missing institution_type,0,flagged
+campuses with missing campus_id,0,flagged
+campuses with missing institution_id,0,flagged
+campuses with missing city,0,flagged
+campuses with missing region,0,flagged
+duplicate institution_id,0,flagged
+same institution_name on different IDs,0,review
+duplicate campus_id,0,flagged
+campuses sharing institution + city + region,92,review (can be valid)
+institutions with unexpected institution_type,0,flagged
+campuses with region not a U.S. state,0,flagged
+city names differing only by upper/lower case,0,review
+campuses with no matching institution,0,flagged
+institutions with no campus,0,flagged
