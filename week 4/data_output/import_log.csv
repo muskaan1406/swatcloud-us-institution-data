@@ -1,0 +1,4 @@
+table_name,source_file,rows_in_file,us_rows_loaded,distinct_source_ids,reporting_years,import_batch,imported_at
+stg_us_institutions,institutions.csv,600,300,300,n/a,WK2-20261213-081832,2026-12-13 08:18:32
+stg_us_campuses,campuses.csv,796,401,401,n/a,WK2-20261213-081832,2026-12-13 08:18:32
+stg_us_campus_enrollment,campus_enrollment.csv,2388,1203,1203,"2023,2024,2025",WK2-20261213-081832,2026-12-13 08:18:32
