@@ -1,0 +1,11 @@
+check,status,detail
+Extract rows equal staging enrollment rows,PASS,1203 vs 1203
+"Extract rows with no institution, city, region or type",PASS,0 rows
+Duplicate campus + year rows,PASS,0 rows
+Campuses with all 3 reporting years,PASS,0 incomplete
+"Year totals agree by state, city and institution",PASS,"totals: 869235, 863319, 905675"
+Year totals match Week 2 import summary,PASS,"Week 2: 869235, 863319, 905675"
+2024 fixture institution_count (12 cities),PASS,0 mismatches
+2024 fixture campus_count (12 cities),PASS,0 mismatches
+2024 fixture campuses_reporting (12 cities),PASS,0 mismatches
+2024 fixture observed_headcount (12 cities),PASS,0 mismatches

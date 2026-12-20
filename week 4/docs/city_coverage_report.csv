@@ -1,0 +1,37 @@
+region,city,reporting_year,institutions,campuses,campuses_reporting,observed_headcount,campuses_missing,coverage_pct,total_status
+CA,Los Angeles,2023,33,36,36,86838,0,100.0,complete
+CA,Los Angeles,2024,33,36,32,84460,4,88.9,partial: 4 campus(es) missing
+CA,Los Angeles,2025,33,36,32,84942,4,88.9,partial: 4 campus(es) missing
+CA,San Jose,2023,31,41,35,71622,6,85.4,partial: 6 campus(es) missing
+CA,San Jose,2024,31,41,35,69758,6,85.4,partial: 6 campus(es) missing
+CA,San Jose,2025,31,41,39,66594,2,95.1,partial: 2 campus(es) missing
+IL,Chicago,2023,39,42,39,100508,3,92.9,partial: 3 campus(es) missing
+IL,Chicago,2024,39,42,35,89360,7,83.3,partial: 7 campus(es) missing
+IL,Chicago,2025,39,42,40,108552,2,95.2,partial: 2 campus(es) missing
+IL,Peoria,2023,36,37,33,84387,4,89.2,partial: 4 campus(es) missing
+IL,Peoria,2024,36,37,36,95993,1,97.3,partial: 1 campus(es) missing
+IL,Peoria,2025,36,37,34,88687,3,91.9,partial: 3 campus(es) missing
+MA,Boston,2023,22,27,23,66708,4,85.2,partial: 4 campus(es) missing
+MA,Boston,2024,22,27,25,61120,2,92.6,partial: 2 campus(es) missing
+MA,Boston,2025,22,27,27,74281,0,100.0,complete
+MA,Worcester,2023,21,24,22,38279,2,91.7,partial: 2 campus(es) missing
+MA,Worcester,2024,21,24,23,43270,1,95.8,partial: 1 campus(es) missing
+MA,Worcester,2025,21,24,22,41880,2,91.7,partial: 2 campus(es) missing
+NY,Buffalo,2023,23,25,23,55310,2,92.0,partial: 2 campus(es) missing
+NY,Buffalo,2024,23,25,24,54096,1,96.0,partial: 1 campus(es) missing
+NY,Buffalo,2025,23,25,25,57059,0,100.0,complete
+NY,New York,2023,34,39,35,87824,4,89.7,partial: 4 campus(es) missing
+NY,New York,2024,34,39,35,94443,4,89.7,partial: 4 campus(es) missing
+NY,New York,2025,34,39,33,83771,6,84.6,partial: 6 campus(es) missing
+TX,Austin,2023,24,28,25,52814,3,89.3,partial: 3 campus(es) missing
+TX,Austin,2024,24,28,27,52545,1,96.4,partial: 1 campus(es) missing
+TX,Austin,2025,24,28,27,58840,1,96.4,partial: 1 campus(es) missing
+TX,Dallas,2023,28,33,29,63256,4,87.9,partial: 4 campus(es) missing
+TX,Dallas,2024,28,33,29,58205,4,87.9,partial: 4 campus(es) missing
+TX,Dallas,2025,28,33,31,66491,2,93.9,partial: 2 campus(es) missing
+WA,Seattle,2023,26,29,27,53564,2,93.1,partial: 2 campus(es) missing
+WA,Seattle,2024,26,29,26,52581,3,89.7,partial: 3 campus(es) missing
+WA,Seattle,2025,26,29,27,68037,2,93.1,partial: 2 campus(es) missing
+WA,Spokane,2023,36,40,36,108125,4,90.0,partial: 4 campus(es) missing
+WA,Spokane,2024,36,40,34,107488,6,85.0,partial: 6 campus(es) missing
+WA,Spokane,2025,36,40,36,106541,4,90.0,partial: 4 campus(es) missing
